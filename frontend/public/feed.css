@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+body {
+  background: #fafafa;
+}
+
+/* ===============================
+   TOP BAR
+================================ */
+.topbar {
+  text-align: center;
+  padding: 12px;
+  font-weight: 600;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ===============================
+   PROFILE
+================================ */
+.profile {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  gap: 12px;
+  background: #fff;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.bio {
+  font-size: 13px;
+  color: #555;
+}
+
+/* ===============================
+   TABS
+================================ */
+.tabs {
+  display: flex;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  border-bottom: 2px solid #000;
+}
+
+/* ===============================
+   GRID (INSTAGRAM STYLE)
+================================ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #ddd;
+}
+
+.grid-item {
+  background: #eee;
+  aspect-ratio: 1 / 1;
+  cursor: pointer;
+  position: relative;
+}
+
+.grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Draft look */
+.grid-item.draft {
+  opacity: 0.4;
+}
+
+/* No image placeholder */
+.no-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+  font-size: 12px;
+  height: 100%;
+}
+
+/* ===============================
+   MODAL (POST VIEW)
+================================ */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  width: 100%;
+  max-width: 420px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 6px;
+  position: relative;
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border: none;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Modal image */
+.modal-content img {
+  width: 100%;
+  display: block;
+}
+
+/* Caption */
+.modal-caption {
+  padding: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Meta info */
+.modal-meta {
+  padding: 0 12px 12px;
+  font-size: 12px;
+  color: #666;
+}

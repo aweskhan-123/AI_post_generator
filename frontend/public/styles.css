@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  max-width: 720px;
+  margin: auto;
+  padding: 16px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #111827;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.image-box {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.image-box img {
+  max-width: 100%;
+  border-radius: 12px;
+  display: none;
+}
+
+/* Mobile polish */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* ===== FEED ===== */
+
+.feed-app {
+  max-width: 420px;
+  margin: auto;
+}
+
+.feed-title {
+  text-align: center;
+  font-family: sans-serif;
+  margin-bottom: 16px;
+}
+
+.feed-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.feed-image {
+  width: 100%;
+  display: block;
+}
+
+.feed-caption {
+  padding: 10px;
+  font-size: 14px;
+}
+
+.status {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.status.draft {
+  color: gray;
+}
+
+.status.scheduled {
+  color: orange;
+}
+
+.status.posted {
+  color: green;
+}
+

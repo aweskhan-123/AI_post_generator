@@ -1,0 +1,33 @@
+# --- FastAPI & Server ---
+fastapi
+uvicorn[standard]
+
+# --- Database (MongoDB) ---
+pymongo
+motor
+
+# --- AI / LLaMA  ---
+transformers
+torch
+sentencepiece
+
+# --- Image Generation (Stable Diffusion) ---
+diffusers
+accelerate
+protobuf
+Pillow
+safetensors
+
+# --- Scheduling ---
+apscheduler
+
+# --- Celery & Redis (for async tasks) ---
+celery
+redis
+
+# --- Environment Variables ---
+python-dotenv
+
+# --- Logging & Utils ---
+loguru
+requests
